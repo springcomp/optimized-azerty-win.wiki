@@ -1,3 +1,11 @@
+- [Application level](#apps)
+  - [Google Sheets](#google-sheets)
+  - [Microsoft Office](#microsoft-office)
+- [Systems level](#system)
+  - [Dell Display Manager](#dell-display-manager)
+  - [Nvidia Geforce Experience](#nvidia-geforce-experience)
+
+<a name="apps"></a>
 ## Application level
 
 In some applications, some keyboard shortcuts no longer work with the AZERTY-NF layout.
@@ -8,6 +16,7 @@ Furthermore, the AZERTY-NF introduces an extensive set of new diacriticals imple
 
 This page lists known applications and the broken keyboard shortcuts.
 
+<a name="google-sheets"></a>
 ### Google Sheets
 
 The following keyboard shortcuts no longer work:
@@ -16,6 +25,7 @@ The following keyboard shortcuts no longer work:
 
 **Solution**: please, use the `Edit | Paste special | Paste format only` menu item instead.
 
+<a name="microsoft-office"></a>
 ### Microsoft Office
 
 In most Office apps, it is impossible to type an `_` (underscore) character in the _backstage_ area.
@@ -26,21 +36,26 @@ For instance. in the `Save As` screen, it is impossible to type an `_` when typi
 
 ![image](https://user-images.githubusercontent.com/8488398/71819285-bbf1e100-308b-11ea-9984-839f6fdbc178.png)
 
-## System level
+<a name="system"></a>
+## Operating System level
 
 Some applications make use of global shortcuts to trigger an action from anywhere.
 Those are notorious for getting in the way of advanced international keyboard layout.
 
-### Nvidia Geforce Experience In-Game Overlay
+<a name="dell-display-manager"></a>
+### Dell Display Manager
 
-By default Nvidia Geforce Experience will break <kbd>AltGr</kbd> functionality for the <kbd>M</kbd>, <kbd>R</kbd> and <kbd>Z</kbd> keys.
+Dell Display Manager lets you define various global shortcuts from the Input Manager and Options tabs depending of your display capabilities.
 
-To fix it, go to GeForce Experience settings and disable the In-Game Overlay.
+**Solution**: you may want to double check they don't conflict with your keyboard layout.
+
+<a name="nvidia-geforce-experience"></a>
+### Nvidia Geforce Experience
+
+By default the Nvidia Geforce Experience In-Game Overlay will break <kbd>AltGr</kbd> functionality for the <kbd>M</kbd>, <kbd>R</kbd> and <kbd>Z</kbd> keys.
+
+**Solution**: to fix it, go to GeForce Experience settings and disable the In-Game Overlay.
 If you still want to use the overlay you will need the redefine the conflicting shortcuts instead.
 To do so, go to the Keyboard shortcuts section of the In-Game Overlay settings.
 Note that it can't make the difference between left and right modifiers which is not helping.
 To avoid conflicts with your keyboard layout and application level shortcuts we recommend you use <kbd>Ctrl</kbd>+<kbd>Shift</kbd> as modifiers notably when combining with printable character keys.
-
-### Dell Display Manager
-
-Dell Display Manager lets you define various global shortcuts from the Input Manager and Options tabs depending of your display capabilities. You may want to double check they don't conflict with your keyboard layout.
