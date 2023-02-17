@@ -1,5 +1,3 @@
-# Keyboard shortcut conflicts
-
 ## Application level
 
 In some applications, some keyboard shortcuts no longer work with the AZERTY-NF layout.
